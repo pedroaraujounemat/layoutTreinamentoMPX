@@ -8,7 +8,7 @@
   --medium-green-bg: #15751d;
   --text-color: #333;
   --nav-link-color: #124f88;
-  --body-bg: #f8f9fa;
+  --body-bg: #f5f5f5;
 
   /* Atribuindo cor padrão */
   --bs-primary: var(--primary-color);
@@ -27,14 +27,24 @@ body {
 }
 
 .acessibilidade-bar .btn {
-  padding: 0.4rem 1.2rem; 
-  white-space: nowrap; 
-}
-
-.acessibilidade-bar .btn-outline-secondary {
+  margin-top: 10px;
+  white-space: nowrap;
   border-color: #ccc;
   color: #555;
+  background-color: white;
   border: none;
+  width: 240px;
+}
+
+.acessibilidade-bar .btn:hover {
+  background-color: #b9dff7;
+  border-color: #b9dff7;
+}
+
+.acessibilidade-bar .btn:active {
+  background-color: #c4e7c7;
+  border-color: #c4e7c7;
+  color: #555;
 }
 
 .btn-primary {
@@ -44,9 +54,9 @@ body {
   padding: 0.5rem 1.5rem;
 }
 .btn-primary:hover {
-  background-color: #0e3c68; 
-  border-color: #0e3c68;
-  color: white;
+  background-color: #b9dff7;
+  border-color: #b9dff7;
+  color: #05437e;
 }
 
 .btn-success {
@@ -56,9 +66,27 @@ body {
   padding: 0.5rem 1.5rem;
 }
 .btn-success:hover {
-  background-color: #006a35;
-  border-color: #006a35;
-  color: white;
+  background-color: #c4e7c7;
+  border-color: #c4e7c7;
+  color: #004d06;
+}
+
+.espaco_logo .btn-success:active {
+  background-color: #ffffff;
+  border-color: #ffffff;
+  color: #15751d;
+}
+
+.espaco_logo .btn-primary:active,
+.noticias .btn-primary:active,
+.galeria-fotos .btn-primary:active {
+  background-color: #ffffff;
+  border-color: #ffffff;
+  color: #0e5699;
+}
+
+.custom-navbar {
+  border-radius: 8px;
 }
 
 .custom-navbar .nav-link {
@@ -93,7 +121,7 @@ body {
 
 .acesso-card {
   background-color: #fff;
-  color: var(--primary-color);
+  color: #1a1a1a;
   padding: 1rem 1.5rem;
   border-radius: 8px;
   text-decoration: none;
@@ -108,8 +136,13 @@ body {
   min-width: 240px;
 }
 .acesso-card:hover {
-  transform: translateY(-5px);
-  color: var(--primary-color);
+  background-color: #c4e7c7;
+}
+
+.acesso-card:active {
+  background-color: #15751d;
+  border-color: #15751d;
+  color: white;
 }
 
 .acesso-card i {
@@ -126,16 +159,6 @@ body {
   flex-shrink: 0;
 }
 
-.acesso-card.card-highlight-1 {
-  background-color: var(--light-green-bg);
-  border-color: #b8dcb8;
-}
-
-.acesso-card.card-highlight-2 {
-  background-color: var(--medium-green-bg);
-  border-color: var(--medium-green-bg);
-}
-
 .btn-carousel {
   background: transparent;
   border: none;
@@ -143,35 +166,46 @@ body {
   font-size: 2rem;
 }
 
-.carousel-indicators-custom {
-  display: flex;
-  justify-content: center;
-  gap: 8px;
-  margin-top: 2rem;
+.acesso-rapido-slider .slick-slide {
+  margin: 0 10px;
 }
-.carousel-indicators-custom button {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background-color: rgba(255, 255, 255, 0.5);
-  border: none;
-  padding: 0;
+
+.acesso-rapido-slider .slick-dots li button:before {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 10px; 
 }
-.carousel-indicators-custom button.active {
-  background-color: white;
+
+.acesso-rapido-slider .slick-dots li.slick-active button:before {
+  color: white;
 }
 
 /* --- Seção de Notícias --- */
-.noticias h2, .galeria-fotos h2, .links-uteis h2 {
+.noticias h2,
+.galeria-fotos h2,
+.links-uteis h2 {
   font-weight: 700;
 }
 
-.noticia-principal, .noticia-secundaria, .custom-card {
+.noticia-principal,
+.noticia-secundaria,
+.custom-card {
   transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
 }
-.noticia-principal:hover, .noticia-secundaria:hover, .custom-card:hover {
+.noticia-principal:hover,
+.noticia-secundaria:hover,
+.custom-card:hover {
   transform: translateY(-5px);
   box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+  background-color: #c4e7c7;
+}
+
+.noticia-principal:active,
+.noticia-secundaria:active,
+.custom-card:active {
+  transform: translateY(-5px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+  background-color: #15751d;
+  color: white;
 }
 
 .noticia-principal .card-title {
@@ -193,13 +227,6 @@ body {
   font-size: 1rem;
 }
 
-.bg-light-green {
-  background-color: var(--light-green-bg);
-}
-
-.bg-dark-green {
-  background-color: var(--success-color);
-}
 .bg-dark-green .card-title {
   color: white;
 }
@@ -257,7 +284,7 @@ body {
       rgba(18, 79, 136, 0.8),
       rgba(18, 79, 136, 0.95)
     ),
-    url("https://media.istockphoto.com/id/1347885412/photo/autumn-landscape-old-oaks-with-yellow-leaves-in-the-park.jpg?s=612x612&w=0&k=20&c=-kxegfMKBb4zdvAEF_CHFDM7CC2nX2rR8dcET9NdmvU="); 
+    url("https://media.istockphoto.com/id/1347885412/photo/autumn-landscape-old-oaks-with-yellow-leaves-in-the-park.jpg?s=612x612&w=0&k=20&c=-kxegfMKBb4zdvAEF_CHFDM7CC2nX2rR8dcET9NdmvU=");
   background-position: center;
 }
 
@@ -287,6 +314,10 @@ body {
 .footer-sitemap li a:hover {
   color: #fff;
   transform: translateX(5px);
+}
+
+.footer-sitemap li a:active {
+  color: #1c7ed6;
 }
 
 .footer-bottom a:hover img {
